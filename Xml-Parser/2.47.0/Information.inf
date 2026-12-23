@@ -11,3 +11,5 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingLanguages-Main:Perl>=5.40.0
     @Xml-Main:Expat>=2.5.0
+LANGUAGEPACKAGE
+    Perl

@@ -11,3 +11,5 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingLanguages-Main:Perl>=5.40.0
     @SystemBase-Main:SystemBase>=0.2.0
+LANGUAGEPACKAGE
+    Perl

@@ -10,3 +10,5 @@ WEBSITE
     https://metacpan.org/pod/URI
 DEPENDENCIES
     @ProgrammingLanguages-Main:Perl>=5.40.0
+LANGUAGEPACKAGE
+    Perl
