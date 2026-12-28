@@ -11,5 +11,11 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingLanguages-Main:Perl>=5.40.0
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @ProgrammingLanguages-Main:Perl>=5.40.0
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Make
 LANGUAGEPACKAGE
     Perl
